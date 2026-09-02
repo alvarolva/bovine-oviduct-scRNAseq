@@ -1,0 +1,9 @@
+name: bovine_oviduct_scrnaseq
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - r-base=4.4.1
+  - r-remotes

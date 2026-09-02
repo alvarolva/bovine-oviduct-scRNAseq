@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+
+# R / RStudio
+.Rhistory
+.RData
+.RDataTmp*
+.Rproj.user/
+
+# Temporary files
+~$*.xlsx
+
+# Sequencing data - deposited separately in GEO
+Matrix/
+
+# Large intermediate Seurat objects
+processed_data/
+
+# Generated analysis outputs
+results/
