@@ -11,11 +11,22 @@
 # Temporary files
 ~$*.xlsx
 
-# Sequencing data - deposited separately in GEO
+# PIPseeker gene-by-cell count matrices (distributed via Zenodo)
 Matrix/
+bovine_oviduct_raw_count_matrices*.tar.gz
 
-# Large intermediate Seurat objects
-processed_data/
+# Local logs
+logs/
 
-# Generated analysis outputs
-results/
+# Large/intermediate Seurat objects
+processed_data/all_cells/
+processed_data/epithelial/
+processed_data/reanalysis/
+processed_data/manuscript_objects/
+processed_data/manuscript_objects_big/
+
+# Reanalysis outputs
+results/reanalysis/
+
+# Canonical manuscript outputs in results/all_cells/
+# and results/epithelial/ are intentionally tracked
