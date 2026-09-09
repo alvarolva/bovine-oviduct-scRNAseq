@@ -101,14 +101,12 @@ The workflow was validated using **R 4.4.1**, **Seurat 5.4.0**, **SeuratObject 5
 
 ## Data availability
 
-The data required to reproduce the computational workflow are deposited in Zenodo:
+The data associated with this study are available from the following repositories:
 
-- **Canonical Seurat checkpoints:** DOI `10.5281/zenodo.22303476`
-- **PIPseeker gene-by-cell count matrices:** DOI `10.5281/zenodo.22304210`
-
-The original sequencing data will be available through the **NCBI Gene Expression Omnibus (GEO)**.
-
-**GEO accession:** pending
+- **Raw sequencing data (NCBI SRA):** BioProject `PRJNA1525693`
+- **BioSamples:** `SAMN63016215`–`SAMN63016229`
+- **Canonical Seurat checkpoints:** Zenodo DOI `10.5281/zenodo.22303476`
+- **PIPseeker gene-by-cell count matrices:** Zenodo DOI `10.5281/zenodo.22304210`
 
 FASTQ processing with PIPseeker™ v3.3 is upstream of the computational workflow provided in this repository. The reproducible analysis presented here therefore begins with the PIPseeker gene-by-cell count matrices.
 

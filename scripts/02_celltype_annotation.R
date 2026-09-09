@@ -472,9 +472,15 @@ make_umap <- function(object, title, cluster_colors) {
   ) +
     labs(title = title) +
     theme(
+      plot.title = element_text(
+        face = "bold",
+        size = 20,
+        hjust = 0.5
+      ),
       axis.title = element_blank(),
       axis.text = element_blank(),
-      axis.ticks = element_blank()
+      axis.ticks = element_blank(),
+      legend.title = element_text(face = "bold", size = 12)
     ) +
     geom_label_repel(
       data = centroids,
@@ -487,6 +493,13 @@ make_umap <- function(object, title, cluster_colors) {
       size = 3.5,
       fontface = "bold",
       max.overlaps = Inf
+    ) +
+    guides(
+      color = guide_legend(
+        ncol = 1,
+        title = title,
+        override.aes = list(size = 4)
+      )
     )
 }
 

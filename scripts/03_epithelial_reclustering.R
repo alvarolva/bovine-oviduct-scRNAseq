@@ -1,8 +1,9 @@
 # 03_epithelial_reanalysis.R
-# Reconstruct the epithelial-cell workflow from the annotated all-cell objects.
-# This script documents the historical analysis path. Exact manuscript UMAPs,
-# cluster identities and downstream figures are reproduced in 04 from the
-# archived epithelial manuscript checkpoints.
+# Bovine oviduct single-cell RNA-seq
+# Epithelial-cell cleaning, SCTransform, Harmony integration and reclustering
+# This script reconstructs the epithelial-cell analysis from the annotated
+# all-cell objects. Exact manuscript UMAPs, cluster identities and downstream
+# figures are reproduced in script 04 from the archived epithelial checkpoints.
 
 # Reproducibility
 RNGkind("L'Ecuyer-CMRG")

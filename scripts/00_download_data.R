@@ -16,8 +16,18 @@
 canonical_record <- "22303476"
 matrix_record <- "22304210"
 
-canonical_dir <- file.path("processed_data", "manuscript_objects")
-matrix_dir <- "Matrix"
+# Detect repository root so the script works both from the repository root
+# and from the scripts/ directory.
+repo_root <- if (dir.exists("scripts")) {
+  normalizePath(".")
+} else if (basename(getwd()) == "scripts") {
+  normalizePath("..")
+} else {
+  stop("Could not find the project root.")
+}
+
+canonical_dir <- file.path(repo_root, "processed_data", "manuscript_objects")
+matrix_dir <- file.path(repo_root, "Matrix")
 options(timeout = 3600)
 dir.create(canonical_dir, recursive = TRUE, showWarnings = FALSE)
 
@@ -144,7 +154,7 @@ if (matrix_complete) {
   
 } else {
   
-  archive_destination <- matrix_archive
+  archive_destination <- file.path(repo_root, matrix_archive)
   
   download_and_verify(
     record = matrix_record,
@@ -157,7 +167,7 @@ if (matrix_complete) {
   
   utils::untar(
     archive_destination,
-    exdir = "."
+    exdir = repo_root
   )
   
   matrix_complete <- all(

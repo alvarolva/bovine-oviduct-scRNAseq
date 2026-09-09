@@ -349,7 +349,7 @@ make_umap <- function(object, title, colors) {
   ) +
     labs(title = title) +
     theme(
-      plot.title = element_text(face = "bold", size = 12, hjust = 0, vjust = 2),
+      plot.title = element_text(face = "bold", size = 20, hjust = 0.5),
       axis.title = element_blank(),
       axis.text = element_blank(),
       axis.ticks = element_blank(),
