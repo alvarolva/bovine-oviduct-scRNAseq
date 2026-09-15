@@ -114,9 +114,9 @@ FASTQ processing with PIPseeker™ v3.3 is upstream of the computational workflo
 
 ## Interactive cell atlas
 
-An interactive browser for exploring gene expression across the bovine oviduct single-cell dataset is available through the Functional Genomics Center Zurich:
+The **Bovine Oviduct Single-Cell Atlas** for interactive exploration of gene expression is available in the companion repository:
 
-https://shiny-public.fgcz.uzh.ch/app/scrna_seq_oviduct_btaurus
+https://github.com/alvarolva/bovine-oviduct-single-cell-atlas
 
 ---
 
